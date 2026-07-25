@@ -1,0 +1,7 @@
+[project]
+name = "mybot"
+version = "0.1.0"
+description = "A multi-agent, event-driven AI assistant with tools, skills, memory, and scheduled jobs."
+readme = "README.md"
+requires-python = ">=3.13.8"
+dependencies = []
